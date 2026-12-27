@@ -1,11 +1,284 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STANDOFF 2 | Official Fan Site</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101014;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #17171d;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e63939;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: #ff3939;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3939;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+    linear-gradient(90deg, #101014 25%, #10101499),
+    url("https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ff3939;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 16px 35px;
+    background: #e63939;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff5555;
+    transform: scale(1.05);
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    font-size: 38px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.section-title span {
+    color: #ff3939;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1c1c24;
+    padding: 30px;
+    border-radius: 10px;
+    border-bottom: 3px solid #e63939;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #292932;
+}
+
+.card h3 {
+    color: #ff4545;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.about {
+    background: #17171d;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #ccc;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0a0a0d;
+    color: #888;
+}
+
+footer span {
+    color: #ff3939;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>hello world</h1>
+
+<header>
+    <div class="logo">STANDOFF 2</div>
+
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#about">Про гру</a>
+        <a href="#weapons">Зброя</a>
+        <a href="#modes">Режими</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>WELCOME TO <span>STANDOFF 2</span></h1>
+
+        <p>
+            Поринь у світ динамічних битв,
+            неймовірних перестрілок та справжнього
+            кіберспорту!
+        </p>
+
+        <a class="btn"
+           href="https://www.standoff2.com/"
+           target="_blank">
+           ДІЗНАТИСЯ БІЛЬШЕ
+        </a>
+    </div>
+</div>
+
+<section id="about" class="about">
+    <h2 class="section-title">ПРО <span>ГРУ</span></h2>
+
+    <p>
+        Standoff 2 — це динамічний багатокористувацький
+        шутер від першої особи. Гравці можуть брати
+        участь у командних битвах, використовувати
+        різноманітну зброю, отримувати скіни та
+        змагатися з іншими гравцями.
+    </p>
+</section>
+
+<section id="weapons">
+    <h2 class="section-title">ПОПУЛЯРНА <span>ЗБРОЯ</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>AKR</h3>
+            <p>Потужна штурмова гвинтівка для досвідчених гравців.</p>
+        </div>
+
+        <div class="card">
+            <h3>M4</h3>
+            <p>Зручна гвинтівка для точних пострілів.</p>
+        </div>
+
+        <div class="card">
+            <h3>AWM</h3>
+            <p>Снайперська гвинтівка з високою потужністю.</p>
+        </div>
+
+        <div class="card">
+            <h3>USP</h3>
+            <p>Класичний пістолет для початку раунду.</p>
+        </div>
+    </div>
+</section>
+
+<section id="modes" class="about">
+    <h2 class="section-title">РЕЖИМИ <span>ГРИ</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Змагальний</h3>
+            <p>Борись за перемогу разом зі своєю командою.</p>
+        </div>
+
+        <div class="card">
+            <h3>Командний бій</h3>
+            <p>Швидкі битви двох команд.</p>
+        </div>
+
+        <div class="card">
+            <h3>Аркада</h3>
+            <p>Розважайся та покращуй свої навички.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <span>STANDOFF 2 FAN SITE</span></p>
+    <p>Фанатський сайт. Не є офіційним ресурсом гри.</p>
+</footer>
+
 </body>
 </html>
